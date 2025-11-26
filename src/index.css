@@ -1,0 +1,17 @@
+/* Load Fresh Consulting fonts - MUST BE FIRST */
+@import url('https://fonts.cdnfonts.com/css/suisse-intl');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Suisse International', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: 'Basier Square Mono', 'Courier New', monospace;
+}
